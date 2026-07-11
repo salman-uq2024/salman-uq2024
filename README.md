@@ -1,31 +1,44 @@
 # Salman Chowdhury
 
-UQ Master of IT student focused on **Power Platform, Power BI, data automation, business systems, and integrations**.
+AI and data-focused software engineer completing a Master of Information Technology at The University of Queensland.
 
-I build practical portfolio projects that show how internal workflows, reporting, automation, and data pipelines can be designed in a way that is easy for recruiters and hiring managers to understand.
+I build practical systems around **RAG and AI applications, data automation, analytics, internal workflows, and full-stack delivery** using Python, TypeScript, SQL and modern cloud tooling. My focus is on projects that are testable, explainable and useful beyond a demo.
 
-## Current Focus
-- Power Platform and workflow automation
-- Power BI and dashboard-ready analytics
-- Business systems and internal tools
-- Data automation and integrations
-- Practical technical portfolio projects with clear business value
+## Featured projects
 
-## Featured Projects
-- [council-request-workflow-demo](https://github.com/salman-uq2024/council-request-workflow-demo) — React and TypeScript internal service request workflow demo covering intake, review, status tracking, validation, and audit history in a council-style environment
-- [asset-insights-dashboard](https://github.com/salman-uq2024/asset-insights-dashboard) — SQL and Python asset analytics project producing dashboard-ready outputs for backlog, condition, maintenance, and renewal planning
-- [web-to-sheets](https://github.com/salman-uq2024/web-to-sheets) — Python automation and integration tool for extracting structured web data, validating outputs, and exporting results into Google Sheets
+### AI and intelligent systems
 
-## Skills
-Power Platform • Power BI • Power Apps • Power Automate • SQL • Python • TypeScript • React • Business Systems • Data Automation • Integrations • APIs
+- [AI FAQ Chatbot](https://github.com/salman-uq2024/ai-faq-chatbot) — full-stack RAG application with document ingestion, cited answers, an admin dashboard, embeddable widget, offline fallback and Playwright CI.
+- [DL Stock Prediction](https://github.com/salman-uq2024/DL_stock_pred) — reproducible time-series forecasting pipeline with chronological evaluation, leakage-safe preprocessing and recurrent-model comparisons.
 
-## Current Direction
-Building recruiter-friendly projects that demonstrate workflow thinking, reporting, automation, integrations, and practical delivery rather than generic demo apps.
+### Data and automation
 
-## Open To
-Part-time, contract, casual, graduate, and entry-level opportunities in Brisbane across:
-- Power Platform
-- Data automation
-- Business systems
-- Applications / workflow roles
-- Integration-focused roles
+- [Web to Sheets](https://github.com/salman-uq2024/web-to-sheets) — configurable Python data-extraction pipeline with validation, rate limiting, deduplication, logging, Google Sheets integration and offline fixtures.
+- [Asset Insights Dashboard](https://github.com/salman-uq2024/asset-insights-dashboard) — SQL and Python analytics project for infrastructure condition, maintenance, risk and renewal planning.
+
+### Software and business systems
+
+- [Council Request Workflow](https://github.com/salman-uq2024/council-request-workflow-demo) — React and TypeScript internal-service workflow covering intake, validation, status transitions and audit history.
+- [Next Speed Kit](https://github.com/salman-uq2024/next-speed-kit) — TypeScript CLI and codemod toolkit for profiling and improving Next.js performance.
+
+## Technical focus
+
+**Languages:** Python, TypeScript, JavaScript, SQL, Java  
+**AI/data:** RAG, embeddings, model evaluation, time-series forecasting, data pipelines, pandas, PyTorch  
+**Software:** React, Next.js, FastAPI, Django, REST APIs, testing, CI/CD, Docker  
+**Business systems:** Power Apps, Power Automate, Power BI, workflow design and operational reporting
+
+## What I am building toward
+
+I am developing deeper capability in AI application engineering, inference systems, ML evaluation and reliable data infrastructure, while retaining a practical focus on business value, privacy, testing and maintainability.
+
+## Opportunities
+
+Open to graduate, junior, part-time and contract opportunities in Brisbane or remote across:
+
+- AI application and ML engineering
+- data engineering and automation
+- backend or full-stack software development
+- business systems and integration engineering
+
+Australian citizen.
