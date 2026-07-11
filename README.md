@@ -40,5 +40,3 @@ Open to graduate, junior, part-time and contract opportunities in Brisbane or re
 - data engineering and automation
 - backend or full-stack software development
 - business systems and integration engineering
-
-Australian citizen.
