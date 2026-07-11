@@ -8,18 +8,18 @@ I build practical systems around **RAG and AI applications, data automation, ana
 
 ### AI and intelligent systems
 
-- [AI FAQ Chatbot](https://github.com/salman-uq2024/ai-faq-chatbot) — full-stack RAG application with document ingestion, cited answers, an admin dashboard, embeddable widget, offline fallback and Playwright CI.
-- [DL Stock Prediction](https://github.com/salman-uq2024/DL_stock_pred) — reproducible time-series forecasting pipeline with chronological evaluation, leakage-safe preprocessing and recurrent-model comparisons.
+- [AI FAQ Chatbot](https://github.com/salman-chowdhury/ai-faq-chatbot) — full-stack RAG application with document ingestion, cited answers, an admin dashboard, embeddable widget, offline fallback and Playwright CI.
+- [DL Stock Prediction](https://github.com/salman-chowdhury/DL_stock_pred) — reproducible time-series forecasting pipeline with chronological evaluation, leakage-safe preprocessing and recurrent-model comparisons.
 
 ### Data and automation
 
-- [Web to Sheets](https://github.com/salman-uq2024/web-to-sheets) — configurable Python data-extraction pipeline with validation, rate limiting, deduplication, logging, Google Sheets integration and offline fixtures.
-- [Asset Insights Dashboard](https://github.com/salman-uq2024/asset-insights-dashboard) — SQL and Python analytics project for infrastructure condition, maintenance, risk and renewal planning.
+- [Web to Sheets](https://github.com/salman-chowdhury/web-to-sheets) — configurable Python data-extraction pipeline with validation, rate limiting, deduplication, logging, Google Sheets integration and offline fixtures.
+- [Asset Insights Dashboard](https://github.com/salman-chowdhury/asset-insights-dashboard) — SQL and Python analytics project for infrastructure condition, maintenance, risk and renewal planning.
 
 ### Software and business systems
 
-- [Council Request Workflow](https://github.com/salman-uq2024/council-request-workflow-demo) — React and TypeScript internal-service workflow covering intake, validation, status transitions and audit history.
-- [Next Speed Kit](https://github.com/salman-uq2024/next-speed-kit) — TypeScript CLI and codemod toolkit for profiling and improving Next.js performance.
+- [Council Request Workflow](https://github.com/salman-chowdhury/council-request-workflow-demo) — React and TypeScript internal-service workflow covering intake, validation, status transitions and audit history.
+- [Next Speed Kit](https://github.com/salman-chowdhury/next-speed-kit) — TypeScript CLI and codemod toolkit for profiling and improving Next.js performance.
 
 ## Technical focus
 
