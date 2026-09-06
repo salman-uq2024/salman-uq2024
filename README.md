@@ -1,42 +1,31 @@
 # Salman Chowdhury
 
-AI and data-focused software engineer completing a Master of Information Technology at The University of Queensland.
+**Graduate / junior software development · AI applications · data and automation**
 
-I build practical systems around **RAG and AI applications, data automation, analytics, internal workflows, and full-stack delivery** using Python, TypeScript, SQL and modern cloud tooling. My focus is on projects that are testable, explainable and useful beyond a demo.
+Australian citizen based in South East Queensland. Completing a **Master of Information Technology at The University of Queensland, expected December 2026**, with an earlier Master of Engineering (Research) from Deakin.
 
-## Featured projects
+I build software that turns operational problems into clear workflows, testable code and useful data. My recent projects use **Python, TypeScript, JavaScript and SQL**, with React/Next.js interfaces, automated checks and documented design decisions. Earlier engineering, research and university teaching experience informs how I investigate problems and explain technical work.
 
-### AI and intelligent systems
+[Portfolio and project walkthroughs](https://salman-chowdhury.github.io/portfolio/)
 
-- [AI FAQ Chatbot](https://github.com/salman-chowdhury/ai-faq-chatbot) — full-stack RAG application with document ingestion, cited answers, an admin dashboard, embeddable widget, offline fallback and Playwright CI.
-- [DL Stock Prediction](https://github.com/salman-chowdhury/DL_stock_pred) — reproducible time-series forecasting pipeline with chronological evaluation, leakage-safe preprocessing and recurrent-model comparisons.
+## Selected projects
 
-### Data and automation
+| Project | What to inspect |
+| --- | --- |
+| **[AI FAQ Chatbot](https://github.com/salman-chowdhury/ai-faq-chatbot)** | Next.js/TypeScript RAG app with document ingestion, cited responses, offline demo and Playwright tests. [Eight-case evaluation](https://github.com/salman-chowdhury/ai-faq-chatbot/blob/main/evaluation/reports/v1/report.md) separates local fallback results from provider-backed quality. |
+| **[Council Request Workflow](https://github.com/salman-chowdhury/council-request-workflow-demo)** | React/TypeScript intake, approval and audit-history demo. [Regression tests](https://github.com/salman-chowdhury/council-request-workflow-demo/blob/main/tests/workflow.test.cjs) cover invalid transitions, blocked storage and recovery. |
+| **[Web to Sheets](https://github.com/salman-chowdhury/web-to-sheets)** | Python extraction and Google Sheets integration with YAML configuration, validation and deduplication. [Delivery tests](https://github.com/salman-chowdhury/web-to-sheets/blob/main/tests/test_cli.py) check that failed uploads remain retryable. |
+| **[Asset Insights](https://github.com/salman-chowdhury/asset-insights-dashboard)** | Python/SQLite analysis of synthetic infrastructure data, producing six reporting CSVs. [Reconciliation tests](https://github.com/salman-chowdhury/asset-insights-dashboard/blob/main/tests/test_analytics.py) trace totals back to source records. |
+| **[Job-Shop Scheduling Lab](https://github.com/salman-chowdhury/job-shop-scheduling-feasibility-lab)** | Independent Python/Streamlit prototype comparing four scheduling rules, downtime replanning and simulation. [Constraint tests](https://github.com/salman-chowdhury/job-shop-scheduling-feasibility-lab/blob/main/tests/test_scheduler.py) check precedence and machine non-overlap. |
+| **[Time-Series Forecasting](https://github.com/salman-chowdhury/DL_stock_pred)** | PyTorch recurrent models plus a separate rolling-origin baseline study. [Results and interpretation](https://github.com/salman-chowdhury/DL_stock_pred/blob/main/evaluation/baselines-v1/report.md) explain why persistence outperformed the other tested baselines. |
 
-- [Web to Sheets](https://github.com/salman-chowdhury/web-to-sheets) — configurable Python data-extraction pipeline with validation, rate limiting, deduplication, logging, Google Sheets integration and offline fixtures.
-- [Asset Insights Dashboard](https://github.com/salman-chowdhury/asset-insights-dashboard) — SQL and Python analytics project for infrastructure condition, maintenance, risk and renewal planning.
+## Find the relevant evidence
 
-### Software and business systems
+- **Software / test engineering:** workflow state transitions, input validation, regression tests, API integration and CI.
+- **Data / digital graduate roles:** SQL joins, reporting reconciliation, chronological model evaluation and reproducible scripts.
+- **Application support / business systems:** [troubleshooting runbook](https://github.com/salman-chowdhury/web-to-sheets/blob/main/docs/ops.md), recovery behaviour and a [Power Apps canvas-app evidence repo](https://github.com/salman-chowdhury/powerapps-service-request-portal).
+- **Engineering / operational systems:** scheduling constraints, simulation, explicit assumptions and comparison of alternatives.
 
-- [Council Request Workflow](https://github.com/salman-chowdhury/council-request-workflow-demo) — React and TypeScript internal-service workflow covering intake, validation, status transitions and audit history.
-- [Next Speed Kit](https://github.com/salman-chowdhury/next-speed-kit) — TypeScript CLI and codemod toolkit for profiling and improving Next.js performance.
+These repositories are personal projects and learning prototypes, not claims of commercial deployments. The scheduling lab is independent of the seven-person FloorSync university team project.
 
-## Technical focus
-
-**Languages:** Python, TypeScript, JavaScript, SQL, Java  
-**AI/data:** RAG, embeddings, model evaluation, time-series forecasting, data pipelines, pandas, PyTorch  
-**Software:** React, Next.js, FastAPI, Django, REST APIs, testing, CI/CD, Docker  
-**Business systems:** Power Apps, Power Automate, Power BI, workflow design and operational reporting
-
-## What I am building toward
-
-I am developing deeper capability in AI application engineering, inference systems, ML evaluation and reliable data infrastructure, while retaining a practical focus on business value, privacy, testing and maintainability.
-
-## Opportunities
-
-Open to graduate, junior, part-time and contract opportunities in Brisbane or remote across:
-
-- AI application and ML engineering
-- data engineering and automation
-- backend or full-stack software development
-- business systems and integration engineering
+**Open to graduate and junior opportunities across Brisbane, the Gold Coast and remote Australia**, including software development, testing, data/automation and technical application support. Also open to suitable part-time and contract work while completing study.
