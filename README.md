@@ -23,9 +23,9 @@ I build software that turns operational problems into clear workflows, testable 
 
 - **Software / test engineering:** workflow state transitions, input validation, regression tests, API integration and CI.
 - **Data / digital graduate roles:** SQL joins, reporting reconciliation, chronological model evaluation and reproducible scripts.
-- **Application support / business systems:** [troubleshooting runbook](https://github.com/salman-chowdhury/web-to-sheets/blob/main/docs/ops.md), recovery behaviour and a [Power Apps canvas-app evidence repo](https://github.com/salman-chowdhury/powerapps-service-request-portal).
+- **Workflow automation / business systems:** [troubleshooting runbook](https://github.com/salman-chowdhury/web-to-sheets/blob/main/docs/ops.md), recovery behaviour and a [Power Apps canvas-app evidence repo](https://github.com/salman-chowdhury/powerapps-service-request-portal).
 - **Engineering / operational systems:** scheduling constraints, simulation, explicit assumptions and comparison of alternatives.
 
-These repositories are personal projects and learning prototypes, not claims of commercial deployments. The scheduling lab is independent of the seven-person FloorSync university team project.
+These repositories document personal projects and learning prototypes. In the seven-person UQ FloorSync team, I prototyped machine-data CRUD and reviewed schedule feasibility constraints. In separate UQ NLP coursework, I compared TF-IDF and dense embedding retrievers across 2,556 queries and evaluated generated answers with chrF2 and METEOR.
 
-**Open to graduate and junior opportunities across Brisbane, the Gold Coast and remote Australia**, including software development, testing, data/automation and technical application support. Also open to suitable part-time and contract work while completing study.
+**Open to graduate and junior opportunities across Brisbane, Logan, the Gold Coast and remote Australia**, including software development, data engineering and analysis, applied AI, and workflow automation. Also open to suitable part-time and contract work while completing study.
